@@ -57,7 +57,7 @@ The data are downloaded from GEO ([GSE156753](https://www.ncbi.nlm.nih.gov/geo/q
 
 ## Use of AI tools
 
-ChatGPT helped with early planning and code. Claude helped to review the method, restructure the notebook, write its code, interpret the results, find sources and draft parts of the text. It also carried out the two other scVI training runs mentioned in the limitations.
+ChatGPT helped with early planning and code. Claude helped to review the method, restructure the notebook, write its code, interpret the results, and draft parts of the text. 
 
 ## Data and main references
 
